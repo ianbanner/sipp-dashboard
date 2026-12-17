@@ -39,22 +39,22 @@
       "action": "SELL",
       "ticker": "NVDA",
       "qty": 27,
-      "price": "$151.66",
-      "total": "estimate, awaiting contract note",
-      "filled": "Wed 18 Nov 2026",
-      "settles": "estimate, awaiting contract note",
-      "note": "estimate, awaiting contract note"
+      "price": "£115.7002",
+      "total": "£3,095.48 net (£3,123.91 consideration − £5.00 dealing − £23.43 FX; confirmed from contract note)",
+      "filled": "Wed 18 Nov 2026, created 16:32:45 UK",
+      "settles": "Thu 19 Nov 2026",
+      "note": "confirmed from contract note"
     },
     {
       "report_week": "2026-W46",
       "action": "SELL",
       "ticker": "NVDA",
       "qty": 27,
-      "price": "~$151.66 (Ian's estimate; contract note not yet read)",
-      "total": "~£3,088 net (estimate, at GBP/USD 1.314 less ~£28 charges)",
-      "filled": "Wed 18 Nov ~16:33 UK (AJ Bell contract-note alert 16:41 UK)",
-      "settles": "Fri 20 Nov (T+2)"
+      "price": "£115.7002",
+      "total": "£3,095.48 net (£3,123.91 consideration − £5.00 dealing − £23.43 FX; confirmed from contract note)",
+      "filled": "Wed 18 Nov 2026, created 16:32:45 UK",
+      "settles": "Thu 19 Nov 2026"
     }
   ],
-  "after_fills_note": "VWRP tranche 3 of 4 filled 10 Nov. NVDA 27 sold 18 Nov under the Q3 results plan (price and proceeds are estimates until the contract note is read). Tranche 4 (VWRP 113, due Mon 23 Nov) has no contract note as of 27 Nov, so it is not recorded as filled; W48 re-tickets it as VWRP 108 for Mon 30 Nov (only if AJ Bell still shows 352 units)."
+  "after_fills_note": "VWRP tranche 3 of 4 filled 10 Nov. NVDA 27 sold 18 Nov under the Q3 results plan at £115.7002 per share, £3,095.48 net (confirmed from the contract note). Tranche 4 (VWRP 113, due Mon 23 Nov) has no contract note as of 27 Nov, so it is not recorded as filled; W48 re-tickets it as VWRP 108 for Mon 30 Nov (only if AJ Bell still shows 352 units)."
 }

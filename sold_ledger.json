@@ -6,13 +6,12 @@
       "ticker": "NVDA",
       "yahoo_symbol": "NVDA",
       "units": 27,
-      "sale_price": 151.66,
-      "currency": "USD",
-      "fx_gbpusd": 1.314,
-      "net_proceeds_gbp": 3087.93,
-      "status": "estimated",
-      "filled": "Wed 18 Nov ~16:33 UK (AJ Bell contract-note alert 16:41 UK)",
-      "note": "From the more complete executed.json SELL fill. executed.json recorded the net as ~£3,088 (estimate, at GBP/USD 1.314 less ~£28 charges). 3087.93 is that same estimate to the penny already in the 20 Nov history cash: 27 × $151.66 / 1.314, less 0.75% FX and £5 dealing. Contract note awaited."
+      "sale_price": 115.7002,
+      "currency": "GBP",
+      "net_proceeds_gbp": 3095.48,
+      "status": "confirmed",
+      "filled": "Wed 18 Nov 2026, created 16:32:45 UK (AJ Bell contract note)",
+      "note": "Confirmed from the AJ Bell contract note sent by Ian on 17 Dec 2026 and filed in Drive 02 Buy-Sell Notes as 20261118 SELL NVDA 27 @ £115.7002.png. Price dealt £115.7002 per share; consideration £3,123.91; dealing charge £5.00; FX charge £23.43; net £3,095.48; settled 19 Nov 2026. Replaces the earlier estimate of £3,087.93 net (27 × $151.66 at GBP/USD 1.314 less charges), which was £7.55 too low."
     }
   ]
 }
