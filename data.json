@@ -1,9 +1,9 @@
 {
   "as_of": "2026-12-17",
-  "generated": "2026-12-17 22:21",
+  "generated": "2026-12-18 20:15",
   "source": {
     "history": "20261217 daily_history.csv",
-    "report": "20261217 2026-W51 Buy-Sell Analysis.md",
+    "report": "20261218 2026-W51 Buy-Sell Analysis.md",
     "holdings": "20261217 Portfolio.md (via history note)",
     "prices": "Yahoo Finance closing prices as recorded in the history note",
     "charges": "AJ Bell published charges, checked 2026-11-12",
@@ -175,61 +175,61 @@
     }
   ],
   "diary": [
-    "Mon 21 Dec: Shell dividend paid (third quarter, $0.3906 a share)",
-    "Thu 24 Dec: London market closes early (12:30)",
+    "Mon 21 Dec: Shell dividend paid",
+    "Thu 24 Dec: London market closes early",
     "Fri 25 Dec: UK and US markets closed",
     "Mon 28 Dec: UK markets closed",
     "Fri 1 Jan: UK and US markets closed for New Year's Day"
   ],
-  "diary_source": "latest SIPP brief email",
+  "diary_source": "history note",
   "advice": {
-    "file": "20261217 2026-W51 Buy-Sell Analysis.md",
-    "title": "2026-W51 Buy-Sell Analysis — Thursday 17 December 2026 (scheduled Thursday run)",
-    "date": "Thu 17 Dec 2026",
-    "tldr": "- **Sleeves:** Tracker 38.5% of 50% · Gilts 5.3% · Gold 4.8% · Picks 26.4% of 40% · cash £31,934 (25.0%). Nothing parked yet.\n- **Deployment:** the last tracker tranche is still outstanding. **BUY VWRP 105** (≈ £14,665), due since 23 Nov. The schedule says never to delay for a rise or a fall.\n- **Top share-picking idea that fits the caps:** **BUY AMZN 11** (≈ £2,247 all-in), Buy 68.7, 3.4% above its 200-day average (the long-term trend line). **MSFT** (Buy 66.2) is still blocked by your rate rule: the US 10-year yield is 4.97% against the 4.75% line.\n- **Sells to consider: none.** All seven theses are intact.\n- **Benchmark:** picks ≈ **−£958 (−2.5%)** against the same money in the global tracker (rolled-forward estimate). Pot ≈ £127,746 against ≈ £133,507 on the 20% line: **≈ £5,760 (4.3%) behind**.",
-    "tickets": "### Market-hours check — Thursday 17 December 2026, 16:05 UK\n\n| Market | Status | Detail |\n| --- | --- | --- |\n| **LSE** | 🟢 Open, closes **16:30 UK today** | Next session **Fri 18 Dec from 08:00 UK** |\n| **NYSE / Nasdaq** | 🟢 Open until **21:00 UK** | Next session **Fri 18 Dec 14:30 UK** |\n\n### Sells / trims — NONE\n\n### Right now — today, 17 Dec\n\n| # | Search in AJ Bell as | Ticker | Sleeve | Action | Qty | Approx price | Approx cost (£, all-in) | Cumulative cash | Order type |\n| --: | --- | --- | --- | --- | --: | --- | --: | --: | --- |\n| 1 | Vanguard FTSE All-World UCITS ETF USD Acc (GBP line) | VWRP | Tracker (tranche 4 of 4) | BUY | 105 | £139.62 | **£14,665.10** (£14,660.10 + £5) | £31,934.32 → £17,269.22 | **Only if AJ Bell shows 352 VWRP.** Limit £141.02. **If you miss 16:30, place it Fri 18 Dec from 08:00** |\n| 2 | Amazon.com Inc | AMZN | Share-picking | BUY | 11 | $258.07 (≈ £202.30) | **£2,246.95** (£2,225.26 + £16.69 FX + £5) | → £15,022.27 | **Only if AJ Bell shows 22 AMZN and price ≥ $249.47.** Limit $260.65. Until 21:00 today, or Fri from 14:30 |\n\n### Next session — Fri 18 Dec, from 08:00 UK (optional, your decision)\n\n| # | Search in AJ Bell as | Ticker | Sleeve | Action | Qty | Approx price | Approx cost (£, all-in) | Cumulative cash | Order type |\n| --: | --- | --- | --- | --- | --: | --- | --: | --: | --- |\n| 3 | Xtrackers II GBP Overnight Rate Swap UCITS ETF 1D | XSTR | Parked cash | BUY | 60 | 18,206p (£182.06) | **£10,928.60** (£10,923.60 + £5) | → £4,093.67 | Only after 1 and 2 show as dealt. Limit 18,240p |\n\n### Notes\n\n- **Why XSTR:** it's a fund that tracks the overnight interest rate, trailing yield 3.80% (AJ Bell page) against about 2.05% on AJ Bell SIPP cash (rate quoted in the v5 script, not re-checked). On £10,924 that's worth roughly £190 a year before £10 to deal in and out. It leaves £1,000 working cash plus about £3,100 for the next idea.\n- **Sizing:** VWRP (50% × £127,746) − £49,146 = £14,727 ÷ £139.62 = **105 units**, rounded down. AMZN: see E.\n- **Cash:** £31,934.32 → £15,022.27 after tickets 1–2 (fees £26.69) → £4,093.67 if you add XSTR (fees £31.69).\n- **US/UK split:** VWRP and XSTR are London-listed £ funds (no FX or stamp duty). AMZN is US (0.75% FX).\n- **Partial option (AMZN only):** skip it entirely rather than cutting it, as fewer shares would drop towards or below the £2,000 minimum. The tracker tranche has no partial option.\n- **Timing:** tonight Micron results · Mon 21 Dec ANT joins the Nasdaq-100, Shell dividend · Thu 24 Dec LSE half-day (12:30) · Fri 25 Dec both closed · Mon 28 Dec LSE closed · Fri 1 Jan both closed.\n- **Already done, don't repeat:** VWRP tranche 3 (116) · VWRP tranche 2 and RELX 39 (29 Oct) · NVDA SELL 27 (18 Nov).",
-    "next_actions": "1. **BUY VWRP 105** — it's the last scheduled tranche, 24 days late, and it takes the tracker to 50%. _First signal: AJ Bell shows 352 units before you deal._\n2. **BUY AMZN 11, limit $260.65** — the only idea that clears every rule. _First signal: AMZN still above $249.47; Micron's results tonight if you deal on Friday._\n3. **Decide on XSTR** — about £11,000 would sit idle after tickets 1 and 2. _First signal: AJ Bell cash of about £15,022 after both deals._ Still waiting on you: the 30% tech cap, the W44 results-window reading, the HSBC 1,650p trim rule, and whether ANT counts towards the tech cap.",
-    "what_changed": "**What changed since the last analysis (W50, Fri 11 Dec)**\n\n1. **Your 16 Dec snapshot settled the two open questions.** VWRP tranche 4 and AMZN 11 were **not** placed, and cash is now a **read figure: £31,934.32**. Both tickets are re-sized below at today's prices.\n2. **The Bank of England held at 4.00%** on a 5–4 vote today; markets had mostly expected a rise. Shares jumped and the pound fell to about $1.276. At 16:05 UK the S&P 500 was +2.3% and the Nasdaq +3.1%.\n3. **HSBC will cut its book equity by $8.5bn** from 1 January by valuing its 16% stake in China's Bank of Communications at market price. HSBC says the effect on its capital ratio is immaterial and payouts aren't affected. It isn't a thesis-break (the original reason for owning the share no longer being true).\n4. **Correction: the Amazon exit test has been misquoted since W48.** Reports said \"capex outrunning operating cash flow\" (capex = spending on data centres and equipment). On that wording it would **already have failed**: in the year to September Amazon spent $210.7bn against $168.3bn of operating cash flow. Your Trade Log actually says \"capital spending guidance rises again **without a matching acceleration in revenue**\". That has **not** fired, because AWS growth sped up from 36.7% to 39.3%. Details in E.\n5. **The pot is ≈ £127,746**, +£956 (+0.75%) since Friday's close (£126,790.64). It's ≈ £5,760 behind the 20% line.",
+    "file": "20261218 2026-W51 Buy-Sell Analysis.md",
+    "title": "2026-W51 Buy-Sell Analysis — Friday 18 December 2026 (scheduled Friday run)",
+    "date": "Fri 18 Dec 2026",
+    "tldr": "- **Sleeves:** Tracker 38.6% of 50% · Gilts 5.2% · Gold 4.7% · Picks 26.7% of 40% · cash £31,934 (24.8%). Nothing parked.\n- **Deployment:** the last tracker tranche is still outstanding: **BUY VWRP 103** (≈ £14,573 incl. £5), limit £142.85, due since 23 Nov. ⚠️ Only if AJ Bell still shows 352 units (16 Dec 15:05 contract-note alert).\n- **Top share-picking idea that fits the caps:** **BUY AMZN 11** (≈ £2,307 all-in), limit £209.77 (~$268.21), Buy 68.7, 6.3% above its 200-day average. **MSFT** (Buy 67.8) is still blocked by your rate rule: the US 10-year yield is 4.98% against the 4.75% line.\n- **Sells to consider: none.** All seven theses are intact.\n- **Benchmark:** picks ≈ **−£886 (−2.3%)** against the same money in the global tracker (rolled-forward estimate; the dashboard's \"since 7 Oct\" measure was −£3,544 at the 17 Dec close). Pot ≈ £128,972 against ≈ £133,574 on the 20% line: **≈ £4,601 (3.4%) behind**.",
+    "tickets": "### Market-hours check — Friday 18 December 2026, 20:15 UK\n\n| Market | Status | Detail |\n| --- | --- | --- |\n| **LSE** | 🔴 Closed since 16:30 | Next session **Mon 21 Dec from 08:00 UK** |\n| **NYSE / Nasdaq** | 🟡 Open, closes **21:00 UK (in about 45 minutes)** | Next full session **Mon 21 Dec 14:30 UK** |\n\nNo UK or US holiday on Mon 21 Dec. Framed for the next full session, as the skill asks: no rushed same-evening trade.\n\n### Sells / trims — NONE\n\n### Right now — NONE\n\n### Next session — Mon 21 Dec\n\n| # | Search in AJ Bell as | Ticker | Sleeve | Action | Qty | Approx price | Approx cost (£, all-in) | Cumulative cash | Order type |\n| --: | --- | --- | --- | --- | --: | --- | --: | --: | --- |\n| 1 | Vanguard FTSE All-World UCITS ETF USD Acc (GBP line) | VWRP | Tracker (tranche 4 of 4) | BUY | 103 | £141.44 | **£14,573.32** (£14,568.32 + £5) | £31,934.32 → £17,361.00 | **ONLY if AJ Bell still shows 352 units** — an AJ Bell contract-note alert arrived at 15:05 UK on Wed 16 Dec (7 mins after your 14:58 snapshot); if you already bought VWRP tranche 4 then, do NOT buy it again, and send the contract note or an updated snapshot. Limit £142.85. From 08:00 UK |\n| 2 | Amazon.com Inc | AMZN | Share-picking | BUY | 11 | £207.69 (~$265.55) | **£2,306.70** (£2,284.57 + £17.13 FX + £5) | → £15,054.30 | Only if AJ Bell shows 22 AMZN and price ≥ £196.18 (~$250.84). Limit £209.77 (~$268.21). From 14:30 UK |\n| 3 | Xtrackers II GBP Overnight Rate Swap UCITS ETF 1D | XSTR | Parked cash | BUY | 60 | £182.11 (18,211p) | **£10,931.60** (£10,926.60 + £5) | → £4,122.70 | Optional, your decision. Only after 1 and 2 show as dealt. Limit £183.93 |\n\n### Notes\n\n- ⚠️ **Check first (VWRP):** ONLY if AJ Bell still shows 352 units — an AJ Bell contract-note alert arrived at 15:05 UK on Wed 16 Dec (7 mins after your 14:58 snapshot); if you already bought VWRP tranche 4 then, do NOT buy it again, and send the contract note or an updated snapshot.\n- **Dividends:** the 16 Dec and 17 Dec dividend alerts may be small unrecorded cash additions. They don't change the ticket sizes materially.\n- **Limits in pounds:** as you asked on 16 Dec, every buy limit is in £ (AJ Bell shows pounds when you place orders). Dollar equivalents are in brackets for AMZN.\n- **Why XSTR:** it tracks the overnight interest rate, trailing yield about 3.8%, against about 2.05% on AJ Bell SIPP cash. On about £10,900 that's worth roughly £190 a year before £10 to deal in and out. It leaves £1,000 working cash plus about £3,100 for the next idea.\n- **Sizing:** VWRP (50% × £128,972) − £49,787 = £14,699 ÷ £141.44 = **103 units**, rounded down. AMZN: see E.\n- **Cash:** £31,934.32 → £15,054.30 after tickets 1–2 (fees £27.13) → £4,122.70 if you add XSTR (fees £32.13).\n- **US/UK split:** VWRP and XSTR are London-listed £ funds (no FX or stamp duty). AMZN is US (0.75% FX).\n- **Partial option (AMZN only):** skip it entirely rather than cutting it, as fewer shares would drop towards or below the £2,000 minimum. The tracker tranche has no partial option.\n- **Timing:** Mon 21 Dec ANT joins the Nasdaq-100, Shell dividend · Thu 24 Dec LSE half-day (12:30) · Fri 25 Dec both closed · Mon 28 Dec LSE closed · Fri 1 Jan both closed.\n- **Already done, don't repeat:** VWRP tranche 3 (116) · VWRP tranche 2 and RELX 39 (29 Oct) · NVDA SELL 27 (18 Nov).",
+    "next_actions": "1. **Check the 16 Dec 15:05 contract-note alert, then BUY VWRP 103, limit £142.85** — it's the last scheduled tranche, 25 days late, and it takes the tracker to 50%. _First signal: AJ Bell's VWRP units (352 = not bought) or the contract note itself._\n2. **BUY AMZN 11, limit £209.77 (~$268.21)** — the only idea that clears every rule. _First signal: AMZN still above £196.18 (~$250.84) on Monday._\n3. **Decide on XSTR** — about £11,000 would sit idle after tickets 1 and 2. _First signal: AJ Bell cash of about £15,054 after both deals._ Still waiting on you: the 30% tech cap, the W44 results-window reading, the HSBC 1,650p trim rule, and whether ANT counts towards the tech cap.",
+    "what_changed": "**What changed since the Thursday 17 Dec W51 run (16:05 UK)**\n\n1. ⚠️ **The 16 Dec contract-note alert is now flagged on the VWRP ticket.** AJ Bell sent \"Secure Message – Contract note\" to your bigagility inbox at **15:05 UK on Wed 16 Dec**, 7 minutes after your 14:58 snapshot. The email gives no trade details. Your snapshot at 14:58 showed VWRP **352**, so if that note is a deal, it happened after the snapshot. Nothing newer has arrived (checked 18 Dec: no AJ Bell emails on 18 Dec), so there is **no confirmed fill** and nothing is added to `executed.json`. Every VWRP line below carries the check-first caveat.\n2. **Two dividend alerts** (Wed 16 Dec 11:34 UK and Thu 17 Dec 10:29 UK, HSBC's dividend was payable 17 Dec) may mean **small unrecorded cash additions**. Cash stays at the 16 Dec read figure of £31,934.32 until a new snapshot.\n3. **Markets rose again on Friday.** The FTSE 100 closed +0.84% at 10,684.84 (AD HOC NEWS, FT). US shares were up at 20:13 UK: S&P 500 7,300 (+1.4%), Nasdaq 24,819 (+1.6%), even though Micron fell about 6% after its record quarter (Reuters, Benzinga, 18 Dec).\n4. **The pot is ≈ £128,972** (LSE Friday closes; US live at 20:13 UK), **+£1,206 (+0.94%)** on Thursday's close (£127,766.31). It is **≈ £4,601 behind** the 20% line.\n5. **Amazon's exit test stays not met** (the 17 Dec correction stands): the Trade Log test is \"capital spending guidance rises again **without a matching acceleration in revenue**\", and AWS growth sped up to 39.3% in Q3. See E.\n6. **Buy limits are now in pounds**, as you asked on 16 Dec.",
     "verdicts": [
       {
         "holding": "HSBA HSBC",
         "verdict": "HOLD",
-        "reasoning": "−3.7% since Fri, 15.4% below its 200-day. Fell on the $8.5bn BoCom accounting change and softer rate expectations. Non-cash, capital ratio and payouts unaffected per HSBC. Buyback continuing. No thesis-break. Dividend payable today."
+        "reasoning": "+1.4% today, −2.2% since last Fri, 14.0% below its 200-day. The $8.5bn BoCom accounting change doesn't affect capital or payouts, per HSBC. No thesis-break. Dividend alert 17 Dec."
       },
       {
         "holding": "GOOG Alphabet C",
         "verdict": "HOLD (re-read stands)",
-        "reasoning": "+3.4% since Fri, +4.5% today after a seven-day losing run. 17.5% below its 200-day and under the $300 review price, so the W44 re-read governs. Search was still growing at 12% in Q3. No adds."
+        "reasoning": "+1.2% today, +5.2% since last Fri. 16.0% below its 200-day and under the $300 review price, so the W44 re-read governs. No adds."
       },
       {
         "holding": "AMZN Amazon",
         "verdict": "HOLD + BUY 11",
-        "reasoning": "+2.2% since Fri. Scores Buy 68.7. Exit test re-checked against the Trade Log and not met (see E). New York's delivery-safety bill is a cost risk, not a break."
+        "reasoning": "+2.4% today, +5.2% since last Fri. Scores Buy 68.7. Exit test (corrected 17 Dec) not met, see E."
       },
       {
         "holding": "MSFT Microsoft",
         "verdict": "HOLD",
-        "reasoning": "−0.3% since Fri, 2.4% below its 200-day. Profit forecasts are rising (26 up, 3 down in 30 days). The rate rule blocks adds."
+        "reasoning": "+3.1% today, back 0.8% above its 200-day. Score 67.8 Buy, but the rate rule blocks adds."
       },
       {
         "holding": "SHEL Shell",
         "verdict": "HOLD",
-        "reasoning": "Flat since Fri, +4.9% vs its 200-day. $5bn buyback running. Diversifier role stands. Dividend payable Mon 21 Dec."
+        "reasoning": "+2.2% today as oil and the FTSE rose. 7.0% above its 200-day. Dividend payable Mon 21 Dec."
       },
       {
         "holding": "REL RELX",
         "verdict": "HOLD",
-        "reasoning": "−1.2% since Fri, +21% vs its 200-day. Exit test (Legal < 7% or STM < 4% growth) not hit. Newest lot is inside its 60-day hold to ~28 Dec."
+        "reasoning": "+1.2% today, 22.2% above its 200-day. Exit test (Legal < 7% or STM < 4% growth) not hit. Newest lot inside its 60-day hold to ~28 Dec."
       },
       {
         "holding": "META Meta",
         "verdict": "HOLD",
-        "reasoning": "+1.9% since Fri, +11.5% vs its 200-day. Written sell-trigger not hit."
+        "reasoning": "+1.5% today, 13.7% above its 200-day. Written sell-trigger not hit."
       },
       {
         "holding": "Global tracker (VWRP, 352)",
         "verdict": "Sleeve",
-        "reasoning": "BUY VWRP 105: tranche 4 of 4"
+        "reasoning": "BUY VWRP 103: tranche 4 of 4 ⚠️ check the 16 Dec contract-note alert"
       },
       {
         "holding": "Gilts (IGLS, 53)",
@@ -248,11 +248,11 @@
         "ticker": "VWRP",
         "name": "Vanguard FTSE All-World UCITS ETF USD Acc (GBP line)",
         "sleeve": "Tracker (tranche 4 of 4)",
-        "qty": "105",
-        "price": "£139.62",
-        "cost": "£14,665.10 (£14,660.10 + £5)",
-        "limit": "Only if AJ Bell shows 352 VWRP. Limit £141.02. If you miss 16:30, place it Fri 18 Dec from 08:00",
-        "timing": "Right now"
+        "qty": "103",
+        "price": "£141.44",
+        "cost": "£14,573.32 (£14,568.32 + £5)",
+        "limit": "ONLY if AJ Bell still shows 352 units — an AJ Bell contract-note alert arrived at 15:05 UK on Wed 16 Dec (7 mins after your 14:58 snapshot); if you already bought VWRP tranche 4 then, do NOT buy it again, and send the contract note or an updated snapshot. Limit £142.85. From 08:00 UK",
+        "timing": "Mon 21 Dec"
       },
       {
         "action": "BUY",
@@ -260,10 +260,10 @@
         "name": "Amazon.com Inc",
         "sleeve": "Share-picking",
         "qty": "11",
-        "price": "$258.07 (≈ £202.30)",
-        "cost": "£2,246.95 (£2,225.26 + £16.69 FX + £5)",
-        "limit": "Only if AJ Bell shows 22 AMZN and price ≥ $249.47. Limit $260.65. Until 21:00 today, or Fri from 14:30",
-        "timing": "Right now"
+        "price": "£207.69 (~$265.55)",
+        "cost": "£2,306.70 (£2,284.57 + £17.13 FX + £5)",
+        "limit": "Only if AJ Bell shows 22 AMZN and price ≥ £196.18 (~$250.84). Limit £209.77 (~$268.21). From 14:30 UK",
+        "timing": "Mon 21 Dec"
       },
       {
         "action": "BUY",
@@ -271,10 +271,10 @@
         "name": "Xtrackers II GBP Overnight Rate Swap UCITS ETF 1D",
         "sleeve": "Parked cash",
         "qty": "60",
-        "price": "18,206p (£182.06)",
-        "cost": "£10,928.60 (£10,923.60 + £5)",
-        "limit": "Only after 1 and 2 show as dealt. Limit 18,240p",
-        "timing": "Fri 18 Dec, from 08:00 UK (optional, your decision)"
+        "price": "£182.11 (18,211p)",
+        "cost": "£10,931.60 (£10,926.60 + £5)",
+        "limit": "Optional, your decision. Only after 1 and 2 show as dealt. Limit £183.93",
+        "timing": "Mon 21 Dec"
       }
     ],
     "sells": "Sells to consider this week: none — all seven theses intact."
@@ -603,7 +603,7 @@
       "month_anchor": "2026-11-17"
     }
   ],
-  "commentary": "The pot rose £2,477 (+1.98%) from Wednesday's close. Wall Street jumped for a second day, led by chip and AI shares: the S&P 500 rose 3.2% to 7,196.60, its second-best day of the year, the Nasdaq rose 4.1% to 24,420.18 and the Dow rose 2.2% (1,057 points) to 48,973.79, with Nvidia up more than 11%. Alphabet Class C rose 5.1% (+£386), Microsoft 4.0% (+£124), Meta 3.8% (+£94) and Amazon 3.7% (+£146); the pound firmed about 0.3% to $1.2790, which trimmed a little of those gains in sterling. In London the FTSE 100 rose 0.95% to 10,596.25, ending a five-day losing streak, after the Bank of England held Bank Rate at 4% by a 5–4 vote, with four members wanting a rise to 4.25%. The global tracker VWRP rose 3.0% (+£1,408), the biggest lift. HSBC rose 1.8% (+£161), Shell 2.7% (+£81) as oil climbed more than 3% after fresh attacks on tankers in the Middle East, and the gold fund 1.3% (+£79), while RELX was little changed (+£6) and the gilt fund edged down (−£7). After the US close, Micron's results sent its shares down about 6% in after-hours trading, which could weigh on chip and AI shares on Friday. Cash is £31,934.32, carried from Wednesday's AJ Bell snapshot; the HSBC dividend was due today, but no newer snapshot confirms it has landed, so it is not included, and neither are VWRP tranche 4 or the AMZN buy, which are not confirmed as placed.",
+  "commentary": null,
   "sell_to_cash": {
     "estimate": true,
     "title": "Estimated cost of selling to cash",
@@ -780,11 +780,11 @@
   "had_i_not_sold": {
     "as_of": "2026-12-17",
     "actual_pot": 127766.31,
-    "had_i_not_sold": 127579.42,
-    "gap_gbp": 186.89,
-    "gap_pct": 0.15,
+    "had_i_not_sold": 127586.03,
+    "gap_gbp": 180.28,
+    "gap_pct": 0.14,
     "complete": true,
-    "fx_gbpusd": 1.2789,
+    "fx_gbpusd": 1.276,
     "fx_date": "2026-12-17",
     "sales": [
       {
@@ -802,17 +802,17 @@
         "current_price": 137.77,
         "current_price_display": "$137.77",
         "current_price_date": "2026-12-17",
-        "current_fx_gbpusd": 1.2789,
-        "current_value_gbp": 2908.59,
-        "difference_gbp": -186.89,
-        "difference_pct": -6.04,
+        "current_fx_gbpusd": 1.276,
+        "current_value_gbp": 2915.2,
+        "difference_gbp": -180.28,
+        "difference_pct": -5.82,
         "skipped": false,
         "skip_reason": null
       }
     ],
     "totals": {
       "proceeds_gbp": 3095.48,
-      "current_value_gbp": 2908.59
+      "current_value_gbp": 2915.2
     },
     "missing": [],
     "note": null
@@ -1410,15 +1410,15 @@
     {
       "as_of": "2026-12-17",
       "actual_pot": 127766.31,
-      "had_i_not_sold": 127579.42,
-      "gap_gbp": 186.89,
-      "gap_pct": 0.15,
+      "had_i_not_sold": 127586.03,
+      "gap_gbp": 180.28,
+      "gap_pct": 0.14,
       "complete": true,
-      "fx_gbpusd": 1.2789,
+      "fx_gbpusd": 1.276,
       "fx_date": "2026-12-17",
       "totals": {
         "proceeds_gbp": 3095.48,
-        "current_value_gbp": 2908.59
+        "current_value_gbp": 2915.2
       },
       "missing": [],
       "sales": [
@@ -1427,11 +1427,11 @@
           "ticker": "NVDA",
           "units": 27,
           "net_proceeds_gbp": 3095.48,
-          "current_value_gbp": 2908.59,
+          "current_value_gbp": 2915.2,
           "current_price": 137.77,
           "current_price_date": "2026-12-17",
-          "difference_gbp": -186.89,
-          "difference_pct": -6.04,
+          "difference_gbp": -180.28,
+          "difference_pct": -5.82,
           "status": "confirmed",
           "skipped": false,
           "skip_reason": null
@@ -1451,12 +1451,12 @@
       "picks_start": 37650.4,
       "buys_in_window": 0.0,
       "money_in": 37650.4,
-      "picks_end": 36938.7,
+      "picks_end": 36980.59,
       "vwrp_end": 38114.68,
-      "picks_return_pct": -1.89,
+      "picks_return_pct": -1.78,
       "vwrp_return_pct": 1.23,
-      "gap_gbp": -1175.97,
-      "gap_pct": -3.09,
+      "gap_gbp": -1134.08,
+      "gap_pct": -2.98,
       "behind": true,
       "excluded": [],
       "complete": true,
@@ -1472,12 +1472,12 @@
       "picks_start": 34658.0,
       "buys_in_window": 7770.85,
       "money_in": 42428.85,
-      "picks_end": 36938.7,
+      "picks_end": 36980.59,
       "vwrp_end": 40482.65,
-      "picks_return_pct": -12.94,
+      "picks_return_pct": -12.84,
       "vwrp_return_pct": -4.59,
-      "gap_gbp": -3543.95,
-      "gap_pct": -8.75,
+      "gap_gbp": -3502.06,
+      "gap_pct": -8.65,
       "behind": true,
       "excluded": [],
       "complete": true,
@@ -1542,12 +1542,12 @@
         "picks_start": 37665.81,
         "buys_in_window": 0.0,
         "money_in": 37665.81,
-        "picks_end": 36938.7,
+        "picks_end": 36980.59,
         "vwrp_end": 37542.07,
-        "picks_return_pct": -1.93,
+        "picks_return_pct": -1.82,
         "vwrp_return_pct": -0.33,
-        "gap_gbp": -603.36,
-        "gap_pct": -1.61,
+        "gap_gbp": -561.47,
+        "gap_pct": -1.5,
         "behind": true,
         "excluded": [],
         "complete": true,
