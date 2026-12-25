@@ -1944,6 +1944,91 @@
       "consecutive_months_behind": 2,
       "current_month_behind": false,
       "missing": []
+    },
+    {
+      "as_of": "2026-12-25",
+      "complete": true,
+      "rolling_1m": {
+        "label": "Rolling 1 month",
+        "start": "2026-11-25",
+        "end": "2026-12-25",
+        "money_in": 36252.33,
+        "picks_end": 38682.71,
+        "vwrp_end": 39098.43,
+        "picks_return_pct": 6.7,
+        "vwrp_return_pct": 7.85,
+        "gap_gbp": -415.72,
+        "gap_pct": -1.06,
+        "behind": true,
+        "complete": true
+      },
+      "since_baseline": {
+        "label": "Since 7 Oct 2026",
+        "start": "2026-10-07",
+        "end": "2026-12-25",
+        "money_in": 42428.85,
+        "picks_end": 38682.71,
+        "vwrp_end": 41602.34,
+        "picks_return_pct": -8.83,
+        "vwrp_return_pct": -1.95,
+        "gap_gbp": -2919.63,
+        "gap_pct": -7.02,
+        "behind": true,
+        "complete": true
+      },
+      "months": [
+        {
+          "label": "Oct 2026",
+          "start": "2026-10-07",
+          "end": "2026-10-31",
+          "money_in": 42428.85,
+          "picks_end": 38148.53,
+          "vwrp_end": 40807.53,
+          "picks_return_pct": -10.09,
+          "vwrp_return_pct": -3.82,
+          "gap_gbp": -2659.0,
+          "gap_pct": -6.52,
+          "behind": true,
+          "complete": true,
+          "month": "2026-10",
+          "month_complete": true
+        },
+        {
+          "label": "Nov 2026",
+          "start": "2026-10-31",
+          "end": "2026-11-30",
+          "money_in": 38148.53,
+          "picks_end": 37665.81,
+          "vwrp_end": 37969.56,
+          "picks_return_pct": -1.27,
+          "vwrp_return_pct": -0.47,
+          "gap_gbp": -303.75,
+          "gap_pct": -0.8,
+          "behind": true,
+          "complete": true,
+          "month": "2026-11",
+          "month_complete": true
+        },
+        {
+          "label": "Dec 2026",
+          "start": "2026-11-30",
+          "end": "2026-12-25",
+          "money_in": 37665.81,
+          "picks_end": 38682.71,
+          "vwrp_end": 38580.42,
+          "picks_return_pct": 2.7,
+          "vwrp_return_pct": 2.43,
+          "gap_gbp": 102.29,
+          "gap_pct": 0.27,
+          "behind": false,
+          "complete": true,
+          "month": "2026-12",
+          "month_complete": false
+        }
+      ],
+      "consecutive_months_behind": 2,
+      "current_month_behind": false,
+      "missing": []
     }
   ]
 }
