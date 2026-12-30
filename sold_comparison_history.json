@@ -868,6 +868,37 @@
           "skip_reason": null
         }
       ]
+    },
+    {
+      "as_of": "2026-12-30",
+      "actual_pot": 130287.29,
+      "had_i_not_sold": 130095.79,
+      "gap_gbp": 191.5,
+      "gap_pct": 0.15,
+      "complete": true,
+      "fx_gbpusd": 1.2707,
+      "fx_date": "2026-12-30",
+      "totals": {
+        "proceeds_gbp": 3095.48,
+        "current_value_gbp": 2903.98
+      },
+      "missing": [],
+      "sales": [
+        {
+          "date": "2026-11-18",
+          "ticker": "NVDA",
+          "units": 27,
+          "net_proceeds_gbp": 3095.48,
+          "current_value_gbp": 2903.98,
+          "current_price": 136.67,
+          "current_price_date": "2026-12-30",
+          "difference_gbp": -191.5,
+          "difference_pct": -6.19,
+          "status": "confirmed",
+          "skipped": false,
+          "skip_reason": null
+        }
+      ]
     }
   ]
 }
