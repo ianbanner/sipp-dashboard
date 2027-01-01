@@ -1,9 +1,9 @@
 {
   "as_of": "2026-12-31",
-  "generated": "2026-12-31 22:25",
+  "generated": "2027-01-01 20:15",
   "source": {
     "history": "20261231 daily_history.csv",
-    "report": "20261231 2026-W53 Buy-Sell Analysis.md",
+    "report": "20270101 2026-W53 Buy-Sell Analysis.md",
     "holdings": "20261217 Portfolio.md (via history note)",
     "prices": "Yahoo Finance closing prices as recorded in the history note",
     "charges": "AJ Bell published charges, checked 2026-11-12",
@@ -180,55 +180,70 @@
     "Wed 13 Jan: US December CPI inflation",
     "Wed 20 Jan: UK December CPI inflation"
   ],
-  "diary_source": "latest SIPP brief email",
+  "diary_source": "history note",
   "advice": {
-    "file": "20261231 2026-W53 Buy-Sell Analysis.md",
-    "title": "2026-W53 Buy-Sell Analysis — Thursday 31 December 2026 (scheduled Thursday run)",
-    "date": "Thu 31 Dec 2026",
-    "tldr": "- **Sleeves:** Tracker 38.7% of 50% · Gilts 5.2% · Gold 4.6% · Picks 26.9% of 40% · cash £31,934 (24.6%). Nothing parked.\n- **Deployment:** the last tracker tranche is still not confirmed. **BUY VWRP 102** (≈ £14,575), due since 23 November, only if AJ Bell still shows 352 units.\n- **Top share-picking idea that fits the caps:** **BUY RELX 75** (≈ £2,533), Buy 67.0. It wins a near-tie with Amazon and adds no US tech. **MSFT** (Buy 67.8) is still blocked by your rate rule: the US 10-year yield is 5.18% against the 4.75% line.\n- **Sells to consider: none.** All seven theses are intact.\n- **Benchmark:** picks ≈ **−£3,347 (−8.1%)** against the same money in the global tracker since 7 October (rolled-forward estimate). Pot ≈ £129,905 against £134,444 on the 20% line: **≈ £4,539 (3.4%) behind**.",
-    "tickets": "### Market-hours check — Thursday 31 December 2026, 16:10 UK\n\n| Market | Status | Detail |\n| --- | --- | --- |\n| **LSE** | 🔴 Closed since 12:30 (New Year's Eve half-day) | Closed Fri 1 Jan. Next session **Mon 4 Jan from 08:00 UK** |\n| **NYSE / Nasdaq** | 🟢 Open until **21:00 UK** | Closed Fri 1 Jan. Next session **Mon 4 Jan 14:30 UK** |\n\n### Sells / trims — NONE\n\n### Right now — NONE\n\nThe US is open, but neither ticket is a US share.\n\n### Next session — Mon 4 Jan 2027, from 08:00 UK\n\n| # | Search in AJ Bell as | Ticker | Sleeve | Action | Qty | Approx price | Approx cost (£, all-in) | Cumulative cash | Order type |\n| --: | --- | --- | --- | --- | --: | --- | --: | --: | --- |\n| 1 | Vanguard FTSE All-World UCITS ETF USD Acc (GBP line) | VWRP | Tracker (tranche 4 of 4) | BUY | 102 | £142.84 | **£14,574.68** (£14,569.68 + £5) | £31,934.32 → £17,359.64 | **Only if AJ Bell shows 352 VWRP.** Limit £144.27 |\n| 2 | RELX PLC (London line, not the US one) | REL | Share-picking | BUY | 75 | 3,354p (£33.54) | **£2,533.08** (£2,515.50 + £12.58 stamp + £5) | → £14,826.56 | **Only if AJ Bell shows 88 RELX** and the price is 3,240p or higher. Limit 3,387p |\n| 3 | Xtrackers II GBP Overnight Rate Swap UCITS ETF 1D | XSTR | Parked cash | BUY | 59 | 18,230p (£182.30) | **£10,760.70** (£10,755.70 + £5) | → £4,065.86 | **Optional, your decision.** Only after 1 and 2 show as dealt. Limit 18,265p |\n\n### Notes\n\n- **These replace the W52 tickets** (VWRP 104, AMZN 11). If you've already bought VWRP tranche 4, don't buy it again. If you've already bought AMZN 11, that was this week's purchase; RELX can still go ahead next week, and cash covers it.\n- **Another run may follow.** The Friday 20:00 job may send its own W53 tickets tomorrow. Use one set, not both.\n- **Sizing:** VWRP (50% × £129,905) − £50,280 = £14,673 ÷ £142.84 = **102 units**, rounded down. RELX: see E.\n- **Cash:** £31,934.32 → £14,826.56 after tickets 1–2 (fees and stamp duty £22.58) → £4,065.86 if you add XSTR (£27.58).\n- **US/UK split:** all three are London-listed, so there's no currency charge. Stamp duty applies to RELX only.\n- **Why XSTR:** it's a fund that tracks the overnight interest rate, paying roughly 3.8% against about 2.05% on AJ Bell SIPP cash (rates carried from W51–W52, not re-checked).\n- **Partial option (RELX only):** 40 shares ≈ £1,353, still above your £1,200 minimum. The tracker tranche has no partial option.\n- **Gap risk:** markets are shut from tonight until Monday while a possible US strike on Iran is in the news. Prices could open well away from today's, which is why each ticket has a limit.\n- **Timing:** Fri 8 Jan US jobs report · Wed 13 Jan US inflation · Mon 18 Jan US closed · about 20 Jan the GOOG pre-results trim window opens.\n- **Already done, don't repeat:** VWRP tranche 3 (116) · VWRP tranche 2 and RELX 39 (29 Oct) · NVDA SELL 27 (18 Nov).",
-    "next_actions": "1. **Check AJ Bell for VWRP and AMZN units** — a snapshot would settle the 16 December alert, any holiday-week trades and the missing dividends. _First signal: 352 VWRP and 22 AMZN mean nothing has been dealt._\n2. **BUY VWRP 102 on Monday 4 January, limit £144.27** — the last scheduled tranche, six weeks late by then; the schedule says never to pause for a fall or a headline. _First signal: 352 units showing before you deal._\n3. **BUY RELX 75 on Monday 4 January, limit 3,387p** — it wins the tie with Amazon and adds no US tech. _First signal: the price is between 3,240p and 3,387p._ Still waiting on you: the 30% tech cap, the unconfirmed-dates question, the HSBC 1,650p trim rule and XSTR.",
-    "what_changed": "**What changed since the last analysis (W52, Fri 25 Dec)**\n\n1. **London shut early today (12:30) and both markets are closed tomorrow.** UK tickets can't be placed until **Monday 4 January, 08:00 UK**.\n2. **Shares are falling for a fourth day.** Oil jumped after a report that the US is weighing strikes on Iran (Brent +5.9% to about $89), and the US 10-year yield (what the US government pays to borrow, which weighs on share prices) rose from 5.06% to **5.18%**. At 16:10 UK the S&P 500 was −1.0% today and −2.4% since Christmas Eve.\n3. **The share-picking ticket switches from Amazon to RELX.** Their scores are now level (67.0 and 66.5). Your rule #8 says to prefer the UK share when two are within about 3 points. It's a close call, and the case against is in E.\n4. **Google disclosed a theft of AI code.** On 29 December it said an intruder had copied code from two Gemini models on 24–25 December. GOOG is −4.6% since Christmas Eve. That isn't one of your written sell triggers.\n5. **The pot is ≈ £129,905**, down £912 (−0.7%) since the Christmas Eve close and ≈ £4,539 behind the 20% line.",
+    "file": "20270101 2026-W53 Buy-Sell Analysis.md",
+    "title": "```text",
+    "date": "Fri 01 Jan 2027",
+    "tldr": "- **Sleeves:** Tracker 38.7% of 50% · Gilts 5.2% of 5% · Gold 4.6% of 5% · Picks 27.0% of 40% · cash £31,934 (24.6%). Nothing parked.\n- **Deployment:** **BUY VWRP 103** (≈ £14,718), the last tracker tranche, due since 23 November, only if AJ Bell still shows 352 units.\n- **Top share-picking idea that fits the caps:** **BUY RELX 75** (≈ £2,533), Buy 67.0. It wins a near-tie with Amazon under your UK tie-break rule and adds no US tech. **MSFT** (Buy 67.8) remains blocked by the rate rule.\n- **Sells to consider: none.** All seven theses are intact.\n- **Benchmark:** picks **−£3,216 (−7.8%)** against the same money in the global tracker since 7 October. Pot £130,052 against £134,444 on the 20% line: **£4,392 (3.3%) behind**.",
+    "tickets": "### Market-hours check — Friday 1 January 2027, 20:15 UK\n\n| Market | Status | Detail |\n| --- | --- | --- |\n| **LSE** | 🔴 Closed — New Year's Day | 31 Dec was a half-day, closing from 12:30 UK ([LSE](https://www.londonstockexchange.com/en/resources/markets-products/business-days)). Next session **Mon 4 Jan from 08:00 UK** |\n| **NYSE / Nasdaq** | 🔴 Closed — New Year's Day | Last session Thu 31 Dec, full day to 21:00 UK. Next session **Mon 4 Jan 14:30 UK** |\n\n### Sells / trims — NONE\n\n### Right now — NONE\n\n### Next session — Mon 4 Jan 2027, from 08:00 UK\n\n| # | Search in AJ Bell as | Ticker | Sleeve | Action | Qty | Approx price | Approx cost (£, all-in) | Cumulative cash | Order type |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | Vanguard FTSE All-World UCITS ETF USD Acc (GBP line) | VWRP | Tracker (tranche 4 of 4) | BUY | 103 | £142.84 | **£14,717.52** (£14,712.52 + £5) | £31,934.32 → £17,216.80 | **Only if AJ Bell shows 352 VWRP.** Limit £144.27 |\n| 2 | RELX PLC (London line, not the US one) | REL | Share-picking | BUY | 75 | £33.54 | **£2,533.08** (£2,515.50 + £12.58 stamp + £5) | → £14,683.72 | **Only if AJ Bell shows 88 RELX** and the price is £32.40 or higher. Limit £33.87 |\n| 3 | Xtrackers II GBP Overnight Rate Swap UCITS ETF 1D | XSTR | Parked cash | BUY | 59 | £182.30 | **£10,760.70** (£10,755.70 + £5) | → £3,923.02 | **Optional, your decision.** Only after 1 and 2 show as dealt. Limit £182.65 |\n\n### Notes\n\n- **These replace yesterday's tickets** (VWRP 102, RELX 75) **and last Friday's** (VWRP 104, AMZN 11). Place one set only. If you have already bought VWRP tranche 4, don't buy it again. If you have already bought AMZN 11, don't buy more Amazon; RELX and Amazon were alternatives, so reassess before adding RELX.\n- **Sizing:** VWRP (50% × £130,051.71) − £50,279.68 = £14,746.17 ÷ £142.84 = **103 units**, rounded down. RELX: see E.\n- **Cash:** £31,934.32 → £14,683.72 after tickets 1–2 (fees and stamp duty £22.58) → £3,923.02 if you add XSTR (£27.58). If both main tickets fill at their limits, cash would be about £14,511.56.\n- **US/UK split:** all three are London-listed, so there's no currency charge. Stamp duty applies to RELX only.\n- **Why XSTR:** it's a fund that tracks the overnight interest rate, paying roughly 3.8% against about 2.05% on AJ Bell SIPP cash (rates carried from earlier reports, not re-checked).\n- **Partial option (RELX only):** 40 shares ≈ £1,353.31 all-in, still above your £1,200 minimum. The tracker tranche has no partial option.\n- **Gap risk:** markets are shut until Monday while possible US strikes on Iran are in the news. Prices could open well away from Thursday's closes, which is why each ticket has a limit.\n- **Timing:** Fri 8 Jan US jobs report · Wed 13 Jan US inflation · Mon 18 Jan US closed · about 19–20 Jan the GOOG pre-results trim window opens.",
+    "next_actions": "1. **Check AJ Bell units and cash and send a snapshot** — it would settle the 16 December alert, any holiday-week trades and the missing dividends. _First signal: 352 VWRP, 88 RELX and 22 AMZN mean none of the recent tickets has been dealt._\n2. **BUY VWRP 103 on Monday 4 January, limit £144.27** — the last scheduled tranche, six weeks late; the schedule says never to pause for a fall or a headline. _First signal: 352 units showing before you deal._\n3. **BUY RELX 75 on Monday 4 January, limit £33.87** — it wins the tie with Amazon and adds no US tech. _First signal: the price is between £32.40 and £33.87._ Still waiting on you: the 30% tech cap, the unconfirmed-dates question, the HSBC £16.50 trim rule and XSTR.",
+    "what_changed": "**What changed since the last analysis (Thu 31 Dec 2026)**\n\n1. **Both markets are closed today for New Year's Day.** London had a half-day on Thursday 31 December, closing from 12:30 UK; the US finished its normal session at 21:00 UK. Both reopen Monday 4 January.\n2. **US shares finished lower.** The S&P 500 closed −0.90% on Thursday at 7,265.61, and the US 10-year yield closed at 5.20%. Oil rose on the report that the US is weighing further strikes on Iran. The FTSE 100 closed +0.11% at 10,960.29.\n3. **The final tracker tranche is now 103 units**, one more than yesterday's 102, because the pot is slightly higher at the US close. RELX 75 is unchanged.\n4. **No new fills found** in the work inbox. The pot is **£130,051.71**, down £757.69 (−0.58%) against the 25 December row.",
     "verdicts": [
       {
         "holding": "HSBA HSBC",
         "verdict": "HOLD",
-        "reasoning": "−1.2% wk, 12.2% below its 200-day average (the long-term trend line). Still buying back shares daily. The Bank of Communications accounting change starts tomorrow and is already announced. No thesis-break."
+        "reasoning": "−1.2% wk; −12.2% vs 200-day. Largest single share, below its 200-day average. No thesis-break found; no adds."
       },
       {
         "holding": "GOOG Alphabet C",
-        "verdict": "HOLD (re-read stands)",
-        "reasoning": "−4.6% wk, 16.6% below its 200-day and under the $300 review price. Code theft checked against your exit test (search advertising shrinking, or over 15% of invested): not met. No adds."
+        "verdict": "HOLD",
+        "reasoning": "−4.0% wk; −16.1% vs 200-day. Below the $300.00 review price (£236.84); the written re-read stands. Google disclosed theft of code from two Gemini models and reported no evidence of manipulation or customer-data access. Exit test (search advertising shrinking, or over 15% of invested) not met on information found. No adds."
       },
       {
         "holding": "AMZN Amazon",
         "verdict": "HOLD",
-        "reasoning": "−1.9% wk, 6.7% above its 200-day. Scores Buy 66.5 and is next in line after RELX. Exit test not met."
+        "reasoning": "−1.5% wk; +7.1% vs 200-day. Scores Buy and is next in line after RELX. Exit test (AWS growth falling below about 25%, or capital spending without revenue acceleration) not met on information found."
       },
       {
         "holding": "MSFT Microsoft",
         "verdict": "HOLD",
-        "reasoning": "−2.2% wk, 1.0% above its 200-day. The rate rule blocks adds, and today's rise in yields moves it further away."
+        "reasoning": "−2.0% wk; +1.2% vs 200-day. Highest raw score, but the US 10-year yield closed at 5.20%, above your 4.75% rate-rule line. No adds."
       },
       {
         "holding": "SHEL Shell",
         "verdict": "HOLD",
-        "reasoning": "+2.3% wk, the best holding, as oil jumped. This is the job it was bought for."
+        "reasoning": "+2.3% wk; +14.0% vs 200-day. Best holding for the week as oil rose on the report of possible US strikes on Iran. This is the hedge it was bought for."
       },
       {
         "holding": "REL RELX",
         "verdict": "HOLD + BUY 75",
-        "reasoning": "+0.7% wk, 24.8% above its 200-day. Exit test (Legal below ~7% growth or STM below 4%) not hit: Legal grew 10% over nine months. The 60-day hold on the 29 October lot has ended."
+        "reasoning": "+0.7% wk; +24.8% vs 200-day. Last reported nine-month figures showed Legal growing 10%; exit test (Legal below ~7% or STM below 4%, or AI taking customers or pricing power) not hit. The 60-day hold on the 29 October lot has ended."
       },
       {
         "holding": "META Meta",
         "verdict": "HOLD",
-        "reasoning": "−5.5% wk, the weakest holding, still 10.3% above its 200-day. A Dutch court halted its smart-glasses sales there on 24 December. That doesn't touch your sell-trigger, which is about advertising to adults."
+        "reasoning": "−4.6% wk; +11.4% vs 200-day. Weakest holding for the week, still above its 200-day average. The Netherlands stopped sales of its smart glasses there on 24 Dec; California's law on personalised feeds for under-16s starts today. Neither is evidence of the written trigger on advertising to adults."
+      },
+      {
+        "holding": "VWRP Global tracker",
+        "verdict": "HOLD",
+        "reasoning": "Add the final scheduled tranche only."
+      },
+      {
+        "holding": "IGLS Gilts",
+        "verdict": "HOLD",
+        "reasoning": "Funded; no signal applies."
+      },
+      {
+        "holding": "SGLN Gold",
+        "verdict": "HOLD",
+        "reasoning": "Price fall only; no signal applies to this sleeve."
       },
       {
         "holding": "Global tracker (VWRP, 352)",
         "verdict": "Sleeve",
-        "reasoning": "BUY VWRP 102: tranche 4 of 4"
+        "reasoning": "BUY VWRP 103: tranche 4 of 4"
       },
       {
         "holding": "Gilts (IGLS, 53)",
@@ -247,9 +262,9 @@
         "ticker": "VWRP",
         "name": "Vanguard FTSE All-World UCITS ETF USD Acc (GBP line)",
         "sleeve": "Tracker (tranche 4 of 4)",
-        "qty": "102",
+        "qty": "103",
         "price": "£142.84",
-        "cost": "£14,574.68 (£14,569.68 + £5)",
+        "cost": "£14,717.52 (£14,712.52 + £5)",
         "limit": "Only if AJ Bell shows 352 VWRP. Limit £144.27",
         "timing": "Mon 4 Jan 2027, from 08:00 UK"
       },
@@ -259,9 +274,9 @@
         "name": "RELX PLC (London line, not the US one)",
         "sleeve": "Share-picking",
         "qty": "75",
-        "price": "3,354p (£33.54)",
+        "price": "£33.54",
         "cost": "£2,533.08 (£2,515.50 + £12.58 stamp + £5)",
-        "limit": "Only if AJ Bell shows 88 RELX and the price is 3,240p or higher. Limit 3,387p",
+        "limit": "Only if AJ Bell shows 88 RELX and the price is £32.40 or higher. Limit £33.87",
         "timing": "Mon 4 Jan 2027, from 08:00 UK"
       },
       {
@@ -270,9 +285,9 @@
         "name": "Xtrackers II GBP Overnight Rate Swap UCITS ETF 1D",
         "sleeve": "Parked cash",
         "qty": "59",
-        "price": "18,230p (£182.30)",
+        "price": "£182.30",
         "cost": "£10,760.70 (£10,755.70 + £5)",
-        "limit": "Optional, your decision. Only after 1 and 2 show as dealt. Limit 18,265p",
+        "limit": "Optional, your decision. Only after 1 and 2 show as dealt. Limit £182.65",
         "timing": "Mon 4 Jan 2027, from 08:00 UK"
       }
     ],
@@ -602,7 +617,7 @@
       "month_anchor": "2026-12-01"
     }
   ],
-  "commentary": "Wall Street fell for a fourth straight day on Thursday, the last trading day of 2026, and the pot slipped as the global tracker, Microsoft, RELX and Amazon fell, more than offsetting gains in the gold fund and Shell. The S&P 500 fell 0.90% to 7,265.61, the Nasdaq 0.96% to 24,493.17 and the Dow 0.88% to 49,520.78, as oil prices and US Treasury yields rose after reports that the US administration was considering further military action against Iran; the 10-year Treasury yield rose to 5.20% from 5.06%. Microsoft fell 1.05% in dollars, Amazon 0.7%, Meta 0.3% and Alphabet Class C 0.3%. The pound weakened from $1.27010 to $1.26670, which added about £52 to the four US holdings once converted to pounds and offset part of those falls. In London the FTSE 100 edged up 0.05% to 10,954.15, its ninth rise in a row, as copper jumped after a US tariff on refined copper imports from 1 January lifted miners, and energy shares rose with oil. In pounds, the global tracker fell 0.4% (−£218), Microsoft 0.8% (−£29), RELX 0.9% (−£26), Amazon 0.4% (−£19), the gilt fund 0.2% (−£14) and HSBC 0.1% (−£11), while Meta (−£1) and Alphabet Class C (+£1) were little changed; Shell rose 1.0% (+£32) with oil, and the gold fund rose 0.8% (+£48) as gold futures rose. Cash is £31,934.32, carried from the 16 Dec AJ Bell snapshot; no newer snapshot confirms the amount of recent dividends, so they are not included, and neither are VWRP tranche 4, the AMZN buy or the RELX buy recommended today, which are not confirmed as placed. The pot fell £236 (−0.18%).",
+  "commentary": null,
   "sell_to_cash": {
     "estimate": true,
     "title": "Estimated cost of selling to cash",
@@ -779,11 +794,11 @@
   "had_i_not_sold": {
     "as_of": "2026-12-31",
     "actual_pot": 130051.63,
-    "had_i_not_sold": 129828.24,
-    "gap_gbp": 223.39,
-    "gap_pct": 0.17,
+    "had_i_not_sold": 129822.81,
+    "gap_gbp": 228.82,
+    "gap_pct": 0.18,
     "complete": true,
-    "fx_gbpusd": 1.2677,
+    "fx_gbpusd": 1.2701,
     "fx_date": "2026-12-31",
     "sales": [
       {
@@ -801,17 +816,17 @@
         "current_price": 134.85,
         "current_price_display": "$134.85",
         "current_price_date": "2026-12-31",
-        "current_fx_gbpusd": 1.2677,
-        "current_value_gbp": 2872.09,
-        "difference_gbp": -223.39,
-        "difference_pct": -7.22,
+        "current_fx_gbpusd": 1.2701,
+        "current_value_gbp": 2866.66,
+        "difference_gbp": -228.82,
+        "difference_pct": -7.39,
         "skipped": false,
         "skip_reason": null
       }
     ],
     "totals": {
       "proceeds_gbp": 3095.48,
-      "current_value_gbp": 2872.09
+      "current_value_gbp": 2866.66
     },
     "missing": [],
     "note": null
@@ -1719,15 +1734,15 @@
     {
       "as_of": "2026-12-31",
       "actual_pot": 130051.63,
-      "had_i_not_sold": 129828.24,
-      "gap_gbp": 223.39,
-      "gap_pct": 0.17,
+      "had_i_not_sold": 129822.81,
+      "gap_gbp": 228.82,
+      "gap_pct": 0.18,
       "complete": true,
-      "fx_gbpusd": 1.2677,
+      "fx_gbpusd": 1.2701,
       "fx_date": "2026-12-31",
       "totals": {
         "proceeds_gbp": 3095.48,
-        "current_value_gbp": 2872.09
+        "current_value_gbp": 2866.66
       },
       "missing": [],
       "sales": [
@@ -1736,11 +1751,11 @@
           "ticker": "NVDA",
           "units": 27,
           "net_proceeds_gbp": 3095.48,
-          "current_value_gbp": 2872.09,
+          "current_value_gbp": 2866.66,
           "current_price": 134.85,
           "current_price_date": "2026-12-31",
-          "difference_gbp": -223.39,
-          "difference_pct": -7.22,
+          "difference_gbp": -228.82,
+          "difference_pct": -7.39,
           "status": "confirmed",
           "skipped": false,
           "skip_reason": null
@@ -1760,12 +1775,12 @@
       "picks_start": 37665.81,
       "buys_in_window": 0.0,
       "money_in": 37665.81,
-      "picks_end": 38217.85,
+      "picks_end": 38181.31,
       "vwrp_end": 38424.4,
-      "picks_return_pct": 1.47,
+      "picks_return_pct": 1.37,
       "vwrp_return_pct": 2.01,
-      "gap_gbp": -206.54,
-      "gap_pct": -0.54,
+      "gap_gbp": -243.09,
+      "gap_pct": -0.63,
       "behind": true,
       "excluded": [],
       "complete": true,
@@ -1781,12 +1796,12 @@
       "picks_start": 34658.0,
       "buys_in_window": 7770.85,
       "money_in": 42428.85,
-      "picks_end": 38217.85,
+      "picks_end": 38181.31,
       "vwrp_end": 41434.09,
-      "picks_return_pct": -9.92,
+      "picks_return_pct": -10.01,
       "vwrp_return_pct": -2.34,
-      "gap_gbp": -3216.24,
-      "gap_pct": -7.76,
+      "gap_gbp": -3252.78,
+      "gap_pct": -7.85,
       "behind": true,
       "excluded": [],
       "complete": true,
@@ -1851,12 +1866,12 @@
         "picks_start": 37665.81,
         "buys_in_window": 0.0,
         "money_in": 37665.81,
-        "picks_end": 38217.85,
+        "picks_end": 38181.31,
         "vwrp_end": 38424.4,
-        "picks_return_pct": 1.47,
+        "picks_return_pct": 1.37,
         "vwrp_return_pct": 2.01,
-        "gap_gbp": -206.54,
-        "gap_pct": -0.54,
+        "gap_gbp": -243.09,
+        "gap_pct": -0.63,
         "behind": true,
         "excluded": [],
         "complete": true,
